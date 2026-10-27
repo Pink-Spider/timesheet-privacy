@@ -5,6 +5,11 @@
 Privacy policy for **출퇴근기록장** (`io.pinkspider.timesheet`),
 served via GitHub Pages at <https://pink-spider.github.io/timesheet-privacy/>.
 
+<p>
+  <a href="https://apps.apple.com/kr/app/id6798968684"><img src="app-store-badge-ko-kr-black.svg" alt="App Store에서 다운로드" height="40" align="middle"></a>
+  <a href="https://play.google.com/store/apps/details?id=io.pinkspider.timesheet"><img src="https://play.google.com/intl/ko/badges/static/images/badges/ko_badge_web_generic.png" alt="Google Play에서 다운로드" height="60" align="middle"></a>
+</p>
+
 Source of truth: `timesheet/store/privacy_policy.html` — edit there, copy here.
 
 Korean only. All work records stay on the device. The policy covers Google
