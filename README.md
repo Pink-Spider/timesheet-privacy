@@ -4,6 +4,7 @@
 
 Privacy policy for **출퇴근기록장** (`io.pinkspider.timesheet`),
 served via GitHub Pages at <https://pink-spider.github.io/timesheet-privacy/>.
+Terms of service (`terms/index.html`, Korean): <https://pink-spider.github.io/timesheet-privacy/terms/>.
 
 <p>
   <a href="https://apps.apple.com/kr/app/id6798968684"><img src="app-store-badge-ko-kr-black.svg" alt="App Store에서 다운로드" height="40" align="middle"></a>
